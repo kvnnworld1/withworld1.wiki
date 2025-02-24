@@ -1,4 +1,4 @@
-Welcome to the world1 wiki!
+This is our wiki guide
 
 [Order Here](https://discord.gg/zKeN743a95)
 
