@@ -11,3 +11,7 @@
 - All accounts logged out at GE
 - Get @World1❤️️Customer after first purchase. (Premium lifetime Discord Rank)
 - Accounts rested +7 days before sold
+---
+Guides:
+- [TOS](https://github.com/kvnnworld1/withworld1/wiki/Terms-of-Service)
+- [Wiki Guides](https://github.com/kvnnworld1/withworld1/wiki/World1-Wiki-Guides)
