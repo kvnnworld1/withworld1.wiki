@@ -4,4 +4,4 @@ Welcome to the world1 wiki!
 
 - - *Payments methods*
 [Paypal](https://paypal.com/paypalme/kvnn1337)
-[PaySafeCard](https://www.paysafecard.com/en-gb)
+<br>[PaySafeCard](https://www.paysafecard.com/en-gb)
