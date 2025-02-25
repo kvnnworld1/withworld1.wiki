@@ -1,8 +1,8 @@
 # Terms of Service
 ---
-In terms of service, so you could get banned. 
+### In terms of service, so you could get banned. 
 <br> This software doesn't come with any Liability or Warranty, I am not responsible if you do get banned.
-<br> Account sell and buy does violate terms of service with third party softwares.
+### <br> Account sell and buy does violate terms of service with third party softwares.
 ---
 1. Refunds
 This is a digital product and therefore we do not provide refunds under any circumstances. Replacements are only provided for banned accounts reported within a timeframe (outlined below).
