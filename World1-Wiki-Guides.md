@@ -1,5 +1,5 @@
 **This is our wiki guide:**
-> Project File
+> Community Project File
 <br>[Download our world1exe](https://github.com/kvnnworld1/withworld1.git)
 
 ---
