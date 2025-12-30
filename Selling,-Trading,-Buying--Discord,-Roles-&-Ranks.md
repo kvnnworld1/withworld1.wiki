@@ -1,7 +1,5 @@
 
 
-**Selling, Trading, Buying  Discord, Roles & Ranks** /
-
 Twitter / X  : 
 @ChilledA_ : 
 
