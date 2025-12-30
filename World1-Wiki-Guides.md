@@ -4,8 +4,9 @@
 
 ---
 
-> Account Marketplace
-<br>[Order Here](https://discord.gg/zKeN743a95)
+> Account Storage & Marketplace 
+<br>[Order Here](https://kvnnstorage.mysellauth.com)
+<br>[Join our Discord here](https://discord.gg/zKeN743a95)
 ---
 - *Payments methods*
 <br>[Paypal](https://paypal.com/paypalme/kvnn1337)
