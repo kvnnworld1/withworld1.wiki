@@ -1,4 +1,3 @@
-- Rules / Terms / T.O.S of 
 
 
 **Selling, Trading, Buying  Discord, Roles & Ranks** /
