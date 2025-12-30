@@ -22,7 +22,7 @@ _<br>Daily Farmer, Levelling, Training for profit, Solo investing._
 - Created on private residential proxies
 - All accounts logged out at GE
 - Get @World1❤️️Customer after first purchase. ( life-time discord rank & discount codes % )
-- Accounts rested +7 days before sold
+- Account's rested +7 days before sold
 ---
 _Guides:_
 - [TOS](https://github.com/kvnnworld1/withworld1/wiki/Terms-of-Service)
