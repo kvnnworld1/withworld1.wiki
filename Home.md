@@ -21,7 +21,7 @@ _<br>Daily Farmer, Levelling, Training for profit, Solo investing._
 - No recovery details as accounts are made to be sold no information kept on file
 - Created on private residential proxies
 - All accounts logged out at GE
-- Get discord rank as 'World1❤️️Customer' after first purchase ( life-time discord rank & discount codes % )
+- Get discord rank as ' World1❤️️Customer ' after first purchase ( life-time discord rank & discount codes % )
 - Account's rested +7 days before sold
 ---
 _Guides:_
