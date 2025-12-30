@@ -12,7 +12,7 @@ _<br>Daily Farmer, Levelling, Training for profit, Solo investing._
 
 <br> 🌐 [KvnnAccountStorage](https://kvnnstorage.mysellauth.com)
 ---
-- 30 days active online logging before +7 days rest before selling
+- 30 days active online logging before +7 days rest selling
 - High Quality Human-Handmade Tutorial Completion
 - Instant Delivery
 - Human-like nicknames and clothing.
