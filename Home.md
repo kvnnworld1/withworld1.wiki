@@ -4,7 +4,7 @@
 <br>We are currently building a **one world** discord community for marketing & gaming.
 <br>You can promote & advertise your projects with us at : … **withworld1**.
 
-**Buy** OSRS RS Account's at Kvnn's Account Storage.
+**Buy** OSRS RS Account's at Kvnn's Storage.
 # kvnn's  Account Storage
 _<br>**+15 Years** of RuneScape Farming_
 _<br>Playing with old-school knowledge & High Expertise._
