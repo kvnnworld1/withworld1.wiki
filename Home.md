@@ -21,8 +21,10 @@ _<br>Daily Farmer, Levelling, Training for profit, Solo investing._
 - No recovery details as accounts are made to be sold no information kept on file
 - Created on private residential proxies
 - All accounts logged out at GE
-- Get discord rank as ' World1❤️️Customer ' after first purchase ( life-time discord rank and discount codes % )
 - Account's rested +7 days before sold
+- Skiller / Ironman / Main / F2p / Pure
+- Family Friendly Account's.
+- Get discord rank as ' World1❤️️Customer ' after first purchase ( life-time discord rank and discount codes % )
 ---
 _Guides:_
 - [TOS](https://github.com/kvnnworld1/withworld1/wiki/Terms-of-Service)
